@@ -1,7 +1,5 @@
 # Hey, I'm Pratiksha 👋
 
-**Engineering calm into complex systems.**
-
 I'm a Full-stack Software Engineer in health-tech, now going all-in on AI. I build platforms that power **national-scale government health programs** — the kind where "it works on my machine" isn't good enough, because real supply chains depend on it.
 
 ## 💡 What drives me
