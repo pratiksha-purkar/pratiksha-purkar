@@ -24,7 +24,7 @@ Lately I've been deep in **GenAI engineering** — building with LLMs, both loca
 ## 📫 Say hi
 
 - 🌐 **Portfolio** → [pratikshapurkar.com](https://pratikshapurkar.com)
-- 💼 **LinkedIn** → [linkedin.com/in/YOUR-USERNAME](https://linkedin.com/in/pratiksha-purkar)
+- 💼 **LinkedIn** → [linkedin.com/in/pratiksha-purkar](https://linkedin.com/in/pratiksha-purkar)
 
 ---
 
